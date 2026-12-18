@@ -3,7 +3,7 @@
 <html lang="fr" data-aud="dsi">
 <head>
 <meta charset="utf-8">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%232F5BEA'/%3E%3Cpath d='M6 8h12M6 12h8M6 16h12' stroke='white' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%230E6F66'/%3E%3Cpath d='M6 8h12M6 12h8M6 16h12' stroke='white' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Stova — la gestion de stock IT, selon qui vous êtes</title>
 <meta name="description" content="Stova : gestion de stock informatique mono-fichier, sans serveur. Une page, quatre regards — DSI, parc, PME, ESN.">
@@ -19,33 +19,33 @@
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 :root{
-  --bg:#0F1730;--ink:#0F1730;--paper:#fff;--soft:#F4F6FB;--line:#D9E0EE;--mut:#5A6478;--acc:#2F5BEA;--acc2:#C8A24B;--on-acc:#fff;
+  --bg:#06312F;--ink:#0C2A28;--paper:#F4F7F6;--soft:#E4EFEC;--line:#CBDDD8;--mut:#53645F;--acc:#0E6F66;--acc2:#C8792B;--on-acc:#fff;
   --fdisp:'Fraunces Variable',Georgia,serif;--fbody:'Archivo Variable',system-ui,sans-serif;--fmono:'JetBrains Mono Variable',monospace;
   --r:3px;--maxw:1180px;
 }
 /* ===== DSI — institutionnel, dossier réglé, sobre ===== */
-html[data-aud=dsi]{--bg:#0E1B33;--ink:#11213E;--paper:#FBFBF8;--soft:#F1F0EA;--line:#D7D3C4;--mut:#5C6476;--acc:#15386E;--acc2:#B08B3E;--on-acc:#fff;--fdisp:'Fraunces Variable',Georgia,serif;--fbody:'Archivo Variable',system-ui,sans-serif;--r:2px}
+html[data-aud=dsi]{--bg:#06312F;--ink:#0C2A28;--paper:#F4F7F6;--soft:#E4EFEC;--line:#CBDDD8;--mut:#53645F;--acc:#0E6F66;--acc2:#C8792B;--on-acc:#fff;--fdisp:'Fraunces Variable',Georgia,serif;--fbody:'Archivo Variable',system-ui,sans-serif;--r:2px}
 /* ===== Parc / magasin — hi-vis atelier ===== */
-html[data-aud=terrain]{--bg:#121212;--ink:#141414;--paper:#17181A;--soft:#1F2024;--line:#33353B;--mut:#A7ACB5;--acc:#F5C518;--acc2:#FF6A00;--on-acc:#141414;--fdisp:'Oswald Variable',Impact,sans-serif;--fbody:'Archivo Variable',system-ui,sans-serif;--r:0px}
-html[data-aud=terrain] body{background:var(--paper);color:#EDEFF2}
+html[data-aud=terrain]{--bg:#061514;--ink:#0C2A28;--paper:#0F2A28;--soft:#133331;--line:#21443F;--mut:#9DB5AF;--acc:#4FC1B4;--acc2:#E09A55;--on-acc:#061514;--fdisp:'Oswald Variable',Impact,sans-serif;--fbody:'Archivo Variable',system-ui,sans-serif;--r:0px}
+html[data-aud=terrain] body{background:var(--paper);color:#E6F0ED}
 /* ===== PME — chaleureux, rond, rassurant ===== */
-html[data-aud=pme]{--bg:#0B3B2E;--ink:#143A2B;--paper:#FBFCF8;--soft:#EEF6EC;--line:#DCE9D7;--mut:#5E7061;--acc:#1E9E6A;--acc2:#F2A33C;--on-acc:#fff;--fdisp:'Nunito Variable',system-ui,sans-serif;--fbody:'Nunito Variable',system-ui,sans-serif;--r:20px}
+html[data-aud=pme]{--bg:#06312F;--ink:#0C2A28;--paper:#F4F7F6;--soft:#E4EFEC;--line:#CBDDD8;--mut:#53645F;--acc:#0E6F66;--acc2:#C8792B;--on-acc:#fff;--fdisp:'Nunito Variable',system-ui,sans-serif;--fbody:'Nunito Variable',system-ui,sans-serif;--r:20px}
 /* ===== ESN — plateforme, sombre, électrique ===== */
-html[data-aud=esn]{--bg:#07070C;--ink:#0B0B12;--paper:#0C0C14;--soft:#13131F;--line:#242436;--mut:#9A9ABA;--acc:#7C5CFF;--acc2:#2CE0C4;--on-acc:#0C0C14;--fdisp:'Space Grotesk Variable',system-ui,sans-serif;--fbody:'Space Grotesk Variable',system-ui,sans-serif;--r:10px}
-html[data-aud=esn] body{background:var(--paper);color:#E7E7F2}
+html[data-aud=esn]{--bg:#061514;--ink:#0C2A28;--paper:#0F2A28;--soft:#133331;--line:#21443F;--mut:#9DB5AF;--acc:#4FC1B4;--acc2:#E09A55;--on-acc:#061514;--fdisp:'Space Grotesk Variable',system-ui,sans-serif;--fbody:'Space Grotesk Variable',system-ui,sans-serif;--r:10px}
+html[data-aud=esn] body{background:var(--paper);color:#E6F0ED}
 /* ===== Banque — premium, coffre, grand livre (ivoire + or + marine) ===== */
-html[data-aud=banque]{--bg:#0A1A30;--ink:#102038;--paper:#F7F6F0;--soft:#ECEADF;--line:#D9D3C1;--mut:#59606F;--acc:#14365F;--acc2:#A6812E;--on-acc:#fff;--fdisp:'Libre Franklin Variable',system-ui,sans-serif;--fbody:'Libre Franklin Variable',system-ui,sans-serif;--r:3px}
+html[data-aud=banque]{--bg:#06312F;--ink:#0C2A28;--paper:#F4F7F6;--soft:#E4EFEC;--line:#CBDDD8;--mut:#53645F;--acc:#0E6F66;--acc2:#C8792B;--on-acc:#fff;--fdisp:'Libre Franklin Variable',system-ui,sans-serif;--fbody:'Libre Franklin Variable',system-ui,sans-serif;--r:3px}
 html[data-aud=banque] h1.title{font-weight:720;letter-spacing:-.02em}
 html[data-aud=banque] .kicker,html[data-aud=banque] .eyebrow{font-family:var(--fmono);text-transform:none;color:var(--acc2)}
 html[data-aud=banque] .pain{border-left:3px solid var(--acc2);border-radius:0 var(--r) var(--r) 0}
 html[data-aud=banque] .pain .n{font-family:var(--fmono)}
 /* ===== Assurance — contrat, protection (pétrole serif + ambre) ===== */
-html[data-aud=assurance]{--bg:#06312F;--ink:#09302E;--paper:#F4F7F6;--soft:#E4EFEC;--line:#CBDDD8;--mut:#53645F;--acc:#0E6F66;--acc2:#C8792B;--on-acc:#fff;--fdisp:'Spectral',Georgia,serif;--fbody:'Libre Franklin Variable',system-ui,sans-serif;--r:6px}
+html[data-aud=assurance]{--bg:#06312F;--ink:#0C2A28;--paper:#F4F7F6;--soft:#E4EFEC;--line:#CBDDD8;--mut:#53645F;--acc:#0E6F66;--acc2:#C8792B;--on-acc:#fff;--fdisp:'Spectral',Georgia,serif;--fbody:'Libre Franklin Variable',system-ui,sans-serif;--r:6px}
 html[data-aud=assurance] h1.title{font-weight:620;letter-spacing:-.01em}
 html[data-aud=assurance] .eyebrow{color:var(--acc)}
 html[data-aud=assurance] .pain{border-top:3px solid var(--acc);border-radius:0 0 var(--r) var(--r)}
 /* ===== Santé — clinique, hygiène (menthe + cyan médical + Inter) ===== */
-html[data-aud=medical]{--bg:#0B2E34;--ink:#0C2A30;--paper:#F2F8F9;--soft:#E1F0F1;--line:#C9E0E2;--mut:#50646A;--acc:#0E8A9E;--acc2:#128A6B;--on-acc:#fff;--fdisp:'Inter Variable',system-ui,sans-serif;--fbody:'Inter Variable',system-ui,sans-serif;--r:12px}
+html[data-aud=medical]{--bg:#06312F;--ink:#0C2A28;--paper:#F4F7F6;--soft:#E4EFEC;--line:#CBDDD8;--mut:#53645F;--acc:#0E6F66;--acc2:#C8792B;--on-acc:#fff;--fdisp:'Inter Variable',system-ui,sans-serif;--fbody:'Inter Variable',system-ui,sans-serif;--r:12px}
 html[data-aud=medical] h1.title{font-weight:760;letter-spacing:-.03em}
 html[data-aud=medical] .eyebrow{color:var(--acc)}
 html[data-aud=medical] .pain{box-shadow:0 12px 28px -22px rgba(12,42,48,.7)}

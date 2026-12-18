@@ -1,0 +1,15 @@
+{
+  "name": "Stova · Gestion de stock",
+  "short_name": "Stova",
+  "description": "Scan et mise à jour du stock depuis un téléphone",
+  "start_url": "./#/terminal",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F0F6F4",
+  "theme_color": "#0C2A28",
+  "lang": "fr",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
